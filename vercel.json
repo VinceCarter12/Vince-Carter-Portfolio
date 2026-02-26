@@ -1,0 +1,31 @@
+{
+  "rewrites": [
+    { "source": "/lunet", "destination": "/projects/lunet.html" },
+    { "source": "/bloom-co", "destination": "/projects/bloom-co.html" },
+    { "source": "/maree", "destination": "/projects/maree.html" },
+    { "source": "/aural", "destination": "/projects/aural.html" },
+    { "source": "/oro-studio", "destination": "/projects/oro-studio.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    },
+    {
+      "source": "/css/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/js/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    }
+  ]
+}

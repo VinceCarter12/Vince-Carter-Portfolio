@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Marée — Brand &amp; UI. A coastal skincare brand shaped by the rhythm of tides and the purity of marine ingredients." />
-  <title>Mar&eacute;e — Trifold</title>
+  <meta name="description" content="Marée — Brand &amp; UI project by Trifold." />
+  <title>Marée — Trifold</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/style.css" />
   <link rel="stylesheet" href="../css/animations.css" />
 </head>
@@ -17,183 +17,120 @@
   <div class="cursor-follower" aria-hidden="true"></div>
   <div class="page-transition" aria-hidden="true"></div>
 
-  <div class="page">
+  <div class="split-layout">
 
-    <!-- Back Nav -->
-    <nav class="back-nav" role="navigation" aria-label="Project navigation">
-      <a href="../index.html" class="back-link" aria-label="Back to all projects">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <line x1="19" y1="12" x2="5" y2="12"/>
-          <polyline points="12,19 5,12 12,5"/>
-        </svg>
-        All Work
-      </a>
-      <a href="../index.html" class="back-nav__logo" aria-label="Trifold — Home">Trifold</a>
-    </nav>
-
-    <main class="main-content">
-
-      <!-- Cover Image -->
-      <div class="project-cover">
-        <div class="project-cover__img" aria-label="Marée cover image — coastal skincare brand">
-          <div class="gradient-placeholder gradient-maree"></div>
-        </div>
+    <div class="split-left">
+      <div class="project-cover-panel">
+        <img src="https://framerusercontent.com/images/V2Yvso3UMTsNiFsqtGNXDIWV0os.jpg?scale-down-to=2048&width=1856&height=2464" alt="Cover Image" loading="eager" />
       </div>
+    </div>
 
-      <!-- Project Header -->
-      <div class="project-header">
+    <div class="split-right project-right">
+
+      <nav class="back-nav" role="navigation" aria-label="Project navigation">
+        <a href="../index.html" class="back-link" aria-label="Back to all projects">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12,19 5,12 12,5"/></svg>
+          All Work
+        </a>
+        <div class="back-nav__tags">
+          <span class="tag">Brand</span>
+          <span class="tag">UI</span>
+        </div>
+      </nav>
+
+      <header class="project-header">
         <h1 class="project-header__title">Mar&eacute;e</h1>
 
-        <p class="project-header__desc">
-          R O O T E D &nbsp; I N &nbsp; C O A S T A L &nbsp; S I M P L I C I T Y , &nbsp;
-          M A R É E &nbsp; I S &nbsp; A &nbsp; S K I N C A R E &nbsp; B R A N D &nbsp;
-          S H A P E D &nbsp; B Y &nbsp; T H E &nbsp; R H Y T H M &nbsp; O F &nbsp; T I D E S &nbsp;
-          A N D &nbsp; T H E &nbsp; P U R I T Y &nbsp; O F &nbsp; M A R I N E &nbsp;
-          I N G R E D I E N T S . &nbsp; T H E &nbsp; B R A N D &nbsp; S P E A K S &nbsp;
-          T O &nbsp; T H O S E &nbsp; W H O &nbsp; F I N D &nbsp; C L A R I T Y &nbsp;
-          I N &nbsp; S A L T &nbsp; A N D &nbsp; S I L E N C E .
-        </p>
-
-        <div class="project-header__actions">
-          <a href="https://framer.link/ArumSep" target="_blank" rel="noopener noreferrer" class="btn-marquee" aria-label="Remix this template">
-            <span class="btn-marquee__inner">
-              <span class="btn-marquee__text">Remix</span>
-              <span class="btn-marquee__text" aria-hidden="true">Remix</span>
-            </span>
-          </a>
-          <a href="https://easyfast.design" target="_blank" rel="noopener noreferrer" class="credit-link" aria-label="Template by EasyFast">
-            By EasyFast
-          </a>
-        </div>
-
-        <div class="project-header__meta">
-          <div class="meta-item">
-            <span class="meta-item__label">Duration</span>
-            <span class="meta-item__value">3 Weeks</span>
+        <div class="project-header__row">
+          <div class="project-header__desc-box">
+            <p class="project-header__desc">Rooted in coastal simplicity, Mar&eacute;e is a skincare brand shaped by the rhythm of tides and the purity of marine ingredients. Viola was invited to express this connection to water&mdash;calm, fluid, and deeply sensory&mdash;through a renewed visual identity.</p>
           </div>
-          <div class="meta-item">
-            <span class="meta-item__label">Year</span>
-            <span class="meta-item__value">2025</span>
+          <div class="project-header__actions">
+            <a href="https://framer.link/ArumSep" target="_blank" rel="noopener noreferrer" class="btn-marquee">
+              <span class="btn-marquee__inner">
+                <span class="btn-marquee__text">Remix</span>
+              </span>
+            </a>
+            <a href="https://easyfast.design/" target="_blank" rel="noopener noreferrer" class="credit-link" aria-label="EasyFast">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            </a>
           </div>
         </div>
-      </div>
 
-      <!-- Gallery -->
+        <div class="project-meta">
+          <div class="meta-col">
+            <span class="meta-col__value">3 Weeks</span>
+            <span class="meta-col__label">Duration</span>
+          </div>
+          <div class="meta-col">
+            <span class="meta-col__value">2025</span>
+            <span class="meta-col__label">Year</span>
+          </div>
+        </div>
+      </header>
+
       <div class="project-gallery" aria-label="Project gallery">
-
-        <div class="gallery-item">
-          <div class="gallery-img gallery-img--square">
-            <div class="gradient-placeholder gradient-maree-sq"></div>
-          </div>
-          <p class="gallery-caption">W O M A N &nbsp; S I L H O U E T T E &nbsp; O N &nbsp; B E A C H</p>
+        <div class="gallery-full">
+          <img src="https://framerusercontent.com/images/mykXtuWinU69no2tBEbQXjxXuQ.jpg?scale-down-to=1024&width=1600&height=1600" alt="Woman silhouette on beach in pink-purple tones" loading="lazy" />
+          <p class="gallery-caption">Woman silhouette on beach in pink-purple tones</p>
         </div>
-
-        <div class="gallery-item">
-          <div class="gallery-img gallery-img--square">
-            <div class="gradient-placeholder gradient-maree" style="aspect-ratio:1/1; filter:brightness(1.1);"></div>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="https://framerusercontent.com/images/lBWBtc8OBuGHAvS5II0Tljd2slo.jpg?scale-down-to=1024&width=1600&height=1600" alt="Portrait of woman with curly hair in dramatic magenta lighting" loading="lazy" />
+            <p class="gallery-caption">Portrait of woman with curly hair in dramatic magenta lighting</p>
           </div>
-          <p class="gallery-caption">P O R T R A I T &nbsp; I N &nbsp; M A G E N T A &nbsp; L I G H T I N G</p>
-        </div>
-
-        <div class="gallery-item">
-          <div class="gallery-img gallery-img--square">
-            <div class="gradient-placeholder gradient-maree-sq" style="aspect-ratio:1/1; filter:saturate(0.8);"></div>
+          <div class="gallery-item">
+            <img src="https://framerusercontent.com/images/n37epTEZu7KPO3n9WMY6IbX9hag.jpg?scale-down-to=1024&width=1600&height=1600" alt="Pink cosmetic bottles on shelf in dim lighting" loading="lazy" />
+            <p class="gallery-caption">Pink cosmetic bottles on shelf in dim lighting</p>
           </div>
-          <p class="gallery-caption">P I N K &nbsp; C O S M E T I C &nbsp; B O T T L E S &nbsp; O N &nbsp; S H E L F</p>
-        </div>
-
-        <div class="gallery-item gallery-item--portrait">
-          <div class="gallery-img gallery-img--portrait">
-            <div class="gradient-placeholder gradient-maree" style="aspect-ratio:3/4;"></div>
+          <div class="gallery-item gallery-item--full">
+            <img src="https://framerusercontent.com/images/0bt9CuVOp7Y0iLelLmnwTA6kXlI.jpg?scale-down-to=1024&width=1450&height=1925" alt="Abstract pink geometric shapes and surfaces" loading="lazy" />
+            <p class="gallery-caption">Abstract pink geometric shapes and surfaces</p>
           </div>
-          <p class="gallery-caption">A B S T R A C T &nbsp; P I N K &nbsp; G E O M E T R I C &nbsp; S H A P E S</p>
         </div>
-
       </div>
 
-      <!-- Testimonial -->
-      <div class="testimonial-section reveal" aria-label="Client testimonial">
-        <span class="testimonial__mark" aria-hidden="true">&ldquo;</span>
-        <p class="testimonial__quote">
-          T H E &nbsp; D E S I G N &nbsp; E V O K E S &nbsp; E X A C T L Y &nbsp; W H A T &nbsp;
-          W E &nbsp; W A N T E D &nbsp; — &nbsp; T H E &nbsp; F E E L I N G &nbsp; O F &nbsp;
-          S T A N D I N G &nbsp; A T &nbsp; T H E &nbsp; W A T E R ' S &nbsp; E D G E &nbsp;
-          A T &nbsp; D U S K . &nbsp; C L E A N , &nbsp; L U M I N O U S , &nbsp;
-          A N D &nbsp; D E E P L Y &nbsp; C A L M .
-        </p>
-        <p class="testimonial__author-name">Isabelle Mornet</p>
-        <p class="testimonial__author-title">Founder, Mar&eacute;e Skincare</p>
-      </div>
-
-      <!-- More Projects -->
       <div class="more-projects" aria-label="More projects">
         <p class="more-projects__heading">More Projects</p>
-        <div class="more-projects__grid" role="list">
+        <ul class="more-projects__list" role="list">
+          <li class="more-project-item">
+            <a href="lunet.html" class="more-project-link">
+              <span class="more-project-link__name">Lunet</span>
+              <span class="more-project-link__tags"><span class="tag">Brand</span><span class="tag">Strategy</span></span>
+              <span></span>
+              <span class="more-project-link__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></span>
+            </a>
+          </li>
+          <li class="more-project-item">
+            <a href="bloom-co.html" class="more-project-link">
+              <span class="more-project-link__name">Bloom &amp; Co.</span>
+              <span class="more-project-link__tags"><span class="tag">Brand</span><span class="tag">Web</span></span>
+              <span></span>
+              <span class="more-project-link__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></span>
+            </a>
+          </li>
+          <li class="more-project-item">
+            <a href="aural.html" class="more-project-link">
+              <span class="more-project-link__name">Aural</span>
+              <span class="more-project-link__tags"><span class="tag">Web</span><span class="tag">UI</span><span class="tag">UX</span></span>
+              <span></span>
+              <span class="more-project-link__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></span>
+            </a>
+          </li>
+        </ul>
+      </div>
 
-          <a href="lunet.html" class="more-project-card" role="listitem" aria-label="Lunet — Brand, Strategy">
-            <div class="more-project-card__img">
-              <div class="gradient-placeholder gradient-lunet"></div>
-            </div>
-            <div class="more-project-card__info">
-              <span class="more-project-card__name">Lunet</span>
-              <div class="more-project-card__tags">
-                <span class="tag">Brand</span>
-                <span class="tag">Strategy</span>
-              </div>
-            </div>
-          </a>
-
-          <a href="bloom-co.html" class="more-project-card" role="listitem" aria-label="Bloom & Co. — Brand, Web">
-            <div class="more-project-card__img">
-              <div class="gradient-placeholder gradient-bloom"></div>
-            </div>
-            <div class="more-project-card__info">
-              <span class="more-project-card__name">Bloom &amp; Co.</span>
-              <div class="more-project-card__tags">
-                <span class="tag">Brand</span>
-                <span class="tag">Web</span>
-              </div>
-            </div>
-          </a>
-
-          <a href="aural.html" class="more-project-card" role="listitem" aria-label="Aural — Web, UI, UX">
-            <div class="more-project-card__img">
-              <div class="gradient-placeholder gradient-aural"></div>
-            </div>
-            <div class="more-project-card__info">
-              <span class="more-project-card__name">Aural</span>
-              <div class="more-project-card__tags">
-                <span class="tag">Web</span>
-                <span class="tag">UI</span>
-                <span class="tag">UX</span>
-              </div>
-            </div>
-          </a>
-
+      <footer class="footer" role="contentinfo">
+        <p class="footer__copy"><span>&copy;</span> EasyFast 2026</p>
+        <div class="footer__icons" role="list" aria-label="Social links">
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="footer__icon" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" stroke-width="2"/></svg></a>
+          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="footer__icon" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://cal.com/" target="_blank" rel="noopener noreferrer" class="footer__icon" aria-label="Cal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg></a>
+          <a href="mailto:info@easyfast.design" class="footer__icon" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg></a>
         </div>
-      </div>
+      </footer>
 
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer" role="contentinfo">
-      <p class="footer__copy"><span>&copy;</span> Trifold 2026</p>
-      <div class="footer__icons" role="list" aria-label="Social links">
-        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="footer__icon" aria-label="Twitter / X" role="listitem">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" stroke-width="2"/></svg>
-        </a>
-        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="footer__icon" aria-label="Instagram" role="listitem">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-        </a>
-        <a href="https://cal.com/" target="_blank" rel="noopener noreferrer" class="footer__icon" aria-label="Schedule a call" role="listitem">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg>
-        </a>
-        <a href="mailto:info@trifold.com" class="footer__icon" aria-label="Send an email" role="listitem">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
-        </a>
-      </div>
-    </footer>
-
+    </div>
   </div>
 
   <script src="../js/main.js"></script>

@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Oro Studio — Brand &amp; Web. An interior design studio with sensitivity to light, proportion, and material texture." />
+  <meta name="description" content="Oro Studio — Brand &amp; Web project by Trifold." />
   <title>Oro Studio — Trifold</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/style.css" />
   <link rel="stylesheet" href="../css/animations.css" />
 </head>
@@ -17,189 +17,124 @@
   <div class="cursor-follower" aria-hidden="true"></div>
   <div class="page-transition" aria-hidden="true"></div>
 
-  <div class="page">
+  <div class="split-layout">
 
-    <!-- Back Nav -->
-    <nav class="back-nav" role="navigation" aria-label="Project navigation">
-      <a href="../index.html" class="back-link" aria-label="Back to all projects">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <line x1="19" y1="12" x2="5" y2="12"/>
-          <polyline points="12,19 5,12 12,5"/>
-        </svg>
-        All Work
-      </a>
-      <a href="../index.html" class="back-nav__logo" aria-label="Trifold — Home">Trifold</a>
-    </nav>
-
-    <main class="main-content">
-
-      <!-- Cover Image -->
-      <div class="project-cover">
-        <div class="project-cover__img" aria-label="Oro Studio cover image — interior design studio">
-          <div class="gradient-placeholder gradient-oro"></div>
-        </div>
+    <div class="split-left">
+      <div class="project-cover-panel">
+        <img src="https://framerusercontent.com/images/m7jAKMRMBg9MY5xLuTeyo05YE.jpg?scale-down-to=2048&width=1766&height=2396" alt="Cover Image" loading="eager" />
       </div>
+    </div>
 
-      <!-- Project Header -->
-      <div class="project-header">
+    <div class="split-right project-right">
+
+      <nav class="back-nav" role="navigation" aria-label="Project navigation">
+        <a href="../index.html" class="back-link" aria-label="Back to all projects">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12,19 5,12 12,5"/></svg>
+          All Work
+        </a>
+        <div class="back-nav__tags">
+          <span class="tag">Brand</span>
+          <span class="tag">Web</span>
+        </div>
+      </nav>
+
+      <header class="project-header">
         <h1 class="project-header__title">Oro Studio</h1>
 
-        <p class="project-header__desc">
-          O R O ' S &nbsp; E A R L Y &nbsp; I D E N T I T Y &nbsp; L A C K E D &nbsp;
-          C O H E S I O N &nbsp; A N D &nbsp; F A I L E D &nbsp; T O &nbsp; E X P R E S S &nbsp;
-          T H E I R &nbsp; S E N S I T I V I T Y &nbsp; T O &nbsp; L I G H T , &nbsp;
-          P R O P O R T I O N , &nbsp; A N D &nbsp; M A T E R I A L &nbsp; T E X T U R E . &nbsp;
-          T H E &nbsp; B R A N D &nbsp; A P P E A R E D &nbsp; M I N I M A L &nbsp; B U T &nbsp;
-          C O L D &nbsp; — &nbsp; M I S S I N G &nbsp; T H E &nbsp; H U M A N &nbsp; Q U A L I T Y &nbsp;
-          E M B E D D E D &nbsp; I N &nbsp; T H E I R &nbsp; I N T E R I O R S .
-        </p>
-
-        <div class="project-header__actions">
-          <a href="https://framer.link/ArumSep" target="_blank" rel="noopener noreferrer" class="btn-marquee" aria-label="Remix this template">
-            <span class="btn-marquee__inner">
-              <span class="btn-marquee__text">Remix</span>
-              <span class="btn-marquee__text" aria-hidden="true">Remix</span>
-            </span>
-          </a>
-          <a href="https://easyfast.design" target="_blank" rel="noopener noreferrer" class="credit-link" aria-label="Template by EasyFast">
-            By EasyFast
-          </a>
-        </div>
-
-        <div class="project-header__meta">
-          <div class="meta-item">
-            <span class="meta-item__label">Duration</span>
-            <span class="meta-item__value">3 Weeks</span>
+        <div class="project-header__row">
+          <div class="project-header__desc-box">
+            <p class="project-header__desc">Oro&rsquo;s early identity lacked cohesion and failed to express their sensitivity to light, proportion, and material texture. The brand appeared minimal but cold&mdash;missing the human quality embedded in their interiors. The challenge was to design an identity that conveyed quiet confidence and material depth.</p>
           </div>
-          <div class="meta-item">
-            <span class="meta-item__label">Year</span>
-            <span class="meta-item__value">2024</span>
+          <div class="project-header__actions">
+            <a href="https://framer.link/ArumSep" target="_blank" rel="noopener noreferrer" class="btn-marquee">
+              <span class="btn-marquee__inner">
+                <span class="btn-marquee__text">Remix</span>
+              </span>
+            </a>
+            <a href="https://easyfast.design/" target="_blank" rel="noopener noreferrer" class="credit-link" aria-label="EasyFast">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            </a>
           </div>
         </div>
-      </div>
 
-      <!-- Gallery -->
+        <div class="project-meta">
+          <div class="meta-col">
+            <span class="meta-col__value">3 Weeks</span>
+            <span class="meta-col__label">Duration</span>
+          </div>
+          <div class="meta-col">
+            <span class="meta-col__value">2024</span>
+            <span class="meta-col__label">Year</span>
+          </div>
+        </div>
+      </header>
+
       <div class="project-gallery" aria-label="Project gallery">
-
-        <div class="gallery-item">
-          <div class="gallery-img gallery-img--square">
-            <div class="gradient-placeholder gradient-oro-sq"></div>
-          </div>
-          <p class="gallery-caption">R E D &nbsp; D I S P L A Y &nbsp; C A B I N E T &nbsp; W I T H &nbsp; F R A M E D &nbsp; A R T W O R K</p>
+        <div class="gallery-full">
+          <img src="https://framerusercontent.com/images/00lXj5wksEaLiO2DDSzGYS8gIk.jpg?scale-down-to=1024&width=1600&height=1600" alt="Red display cabinet with framed landscape artwork" loading="lazy" />
+          <p class="gallery-caption">Red display cabinet with framed landscape artwork</p>
         </div>
-
-        <div class="gallery-item">
-          <div class="gallery-img gallery-img--square">
-            <div class="gradient-placeholder gradient-oro" style="aspect-ratio:1/1; filter:brightness(1.2);"></div>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <img src="https://framerusercontent.com/images/aQjyytNaZTSg04uENNahM67KNDU.jpg?scale-down-to=1024&width=1600&height=1600" alt="Glowing candle near sheer curtain in dark room" loading="lazy" />
+            <p class="gallery-caption">Glowing candle near sheer curtain in dark room</p>
           </div>
-          <p class="gallery-caption">G L O W I N G &nbsp; C A N D L E &nbsp; N E A R &nbsp; S H E E R &nbsp; C U R T A I N</p>
-        </div>
-
-        <div class="gallery-item gallery-item--landscape">
-          <div class="gallery-img gallery-img--landscape">
-            <div class="gradient-placeholder gradient-oro-sq" style="aspect-ratio:4/3;"></div>
+          <div class="gallery-item">
+            <img src="https://framerusercontent.com/images/poVouL4ITKFRoJqw1pEZ4oQJfyo.jpg?scale-down-to=1024&width=1925&height=1450" alt="Sculptural curved furniture piece in deep red room" loading="lazy" />
+            <p class="gallery-caption">Sculptural curved furniture piece in deep red room</p>
           </div>
-          <p class="gallery-caption">S C U L P T U R A L &nbsp; C U R V E D &nbsp; F U R N I T U R E &nbsp; I N &nbsp; D E E P &nbsp; R E D &nbsp; R O O M</p>
-        </div>
-
-        <div class="gallery-item">
-          <div class="gallery-img gallery-img--square">
-            <div class="gradient-placeholder gradient-oro" style="aspect-ratio:1/1; filter:saturate(1.1);"></div>
+          <div class="gallery-item">
+            <img src="https://framerusercontent.com/images/pYLbKvGH03HXLez56Lztle1Fuk.jpg?scale-down-to=1024&width=1600&height=1600" alt="Person sitting alone in moody red-lit space" loading="lazy" />
+            <p class="gallery-caption">Person sitting alone in moody red-lit space</p>
           </div>
-          <p class="gallery-caption">P E R S O N &nbsp; S I T T I N G &nbsp; I N &nbsp; M O O D Y &nbsp; R E D - L I T &nbsp; S P A C E</p>
-        </div>
-
-        <div class="gallery-item">
-          <div class="gallery-img gallery-img--square">
-            <div class="gradient-placeholder gradient-oro-sq" style="aspect-ratio:1/1; filter:brightness(0.85);"></div>
+          <div class="gallery-item">
+            <img src="https://framerusercontent.com/images/rgWT524sHQVSoKzcPjWlQnnNGE.jpg?scale-down-to=1024&width=1600&height=1600" alt="Library interior with bookshelves and armchair in warm red tones" loading="lazy" />
+            <p class="gallery-caption">Library interior with bookshelves and armchair in warm red tones</p>
           </div>
-          <p class="gallery-caption">L I B R A R Y &nbsp; I N T E R I O R &nbsp; W I T H &nbsp; W A R M &nbsp; R E D &nbsp; T O N E S</p>
         </div>
-
       </div>
 
-      <!-- Testimonial -->
-      <div class="testimonial-section reveal" aria-label="Client testimonial">
-        <span class="testimonial__mark" aria-hidden="true">&ldquo;</span>
-        <p class="testimonial__quote">
-          T H E &nbsp; N E W &nbsp; I D E N T I T Y &nbsp; C A R R I E S &nbsp; T H E &nbsp;
-          S A M E &nbsp; W E I G H T &nbsp; A S &nbsp; O U R &nbsp; I N T E R I O R S &nbsp; — &nbsp;
-          D E L I B E R A T E , &nbsp; W A R M , &nbsp; A N D &nbsp; P R E C I S E . &nbsp;
-          I T &nbsp; N O &nbsp; L O N G E R &nbsp; F E E L S &nbsp; L I K E &nbsp; A &nbsp;
-          L O G O . &nbsp; I T &nbsp; F E E L S &nbsp; L I K E &nbsp; A &nbsp; R O O M .
-        </p>
-        <p class="testimonial__author-name">Elena Orso</p>
-        <p class="testimonial__author-title">Principal, Oro Studio</p>
-      </div>
-
-      <!-- More Projects -->
       <div class="more-projects" aria-label="More projects">
         <p class="more-projects__heading">More Projects</p>
-        <div class="more-projects__grid" role="list">
+        <ul class="more-projects__list" role="list">
+          <li class="more-project-item">
+            <a href="lunet.html" class="more-project-link">
+              <span class="more-project-link__name">Lunet</span>
+              <span class="more-project-link__tags"><span class="tag">Brand</span><span class="tag">Strategy</span></span>
+              <span></span>
+              <span class="more-project-link__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></span>
+            </a>
+          </li>
+          <li class="more-project-item">
+            <a href="bloom-co.html" class="more-project-link">
+              <span class="more-project-link__name">Bloom &amp; Co.</span>
+              <span class="more-project-link__tags"><span class="tag">Brand</span><span class="tag">Web</span></span>
+              <span></span>
+              <span class="more-project-link__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></span>
+            </a>
+          </li>
+          <li class="more-project-item">
+            <a href="maree.html" class="more-project-link">
+              <span class="more-project-link__name">Mar&eacute;e</span>
+              <span class="more-project-link__tags"><span class="tag">Brand</span><span class="tag">UI</span></span>
+              <span></span>
+              <span class="more-project-link__arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></span>
+            </a>
+          </li>
+        </ul>
+      </div>
 
-          <a href="lunet.html" class="more-project-card" role="listitem" aria-label="Lunet — Brand, Strategy">
-            <div class="more-project-card__img">
-              <div class="gradient-placeholder gradient-lunet"></div>
-            </div>
-            <div class="more-project-card__info">
-              <span class="more-project-card__name">Lunet</span>
-              <div class="more-project-card__tags">
-                <span class="tag">Brand</span>
-                <span class="tag">Strategy</span>
-              </div>
-            </div>
-          </a>
-
-          <a href="bloom-co.html" class="more-project-card" role="listitem" aria-label="Bloom & Co. — Brand, Web">
-            <div class="more-project-card__img">
-              <div class="gradient-placeholder gradient-bloom"></div>
-            </div>
-            <div class="more-project-card__info">
-              <span class="more-project-card__name">Bloom &amp; Co.</span>
-              <div class="more-project-card__tags">
-                <span class="tag">Brand</span>
-                <span class="tag">Web</span>
-              </div>
-            </div>
-          </a>
-
-          <a href="maree.html" class="more-project-card" role="listitem" aria-label="Marée — Brand, UI">
-            <div class="more-project-card__img">
-              <div class="gradient-placeholder gradient-maree"></div>
-            </div>
-            <div class="more-project-card__info">
-              <span class="more-project-card__name">Mar&eacute;e</span>
-              <div class="more-project-card__tags">
-                <span class="tag">Brand</span>
-                <span class="tag">UI</span>
-              </div>
-            </div>
-          </a>
-
+      <footer class="footer" role="contentinfo">
+        <p class="footer__copy"><span>&copy;</span> EasyFast 2026</p>
+        <div class="footer__icons" role="list" aria-label="Social links">
+          <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="footer__icon" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" stroke-width="2"/></svg></a>
+          <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="footer__icon" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://cal.com/" target="_blank" rel="noopener noreferrer" class="footer__icon" aria-label="Cal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg></a>
+          <a href="mailto:info@easyfast.design" class="footer__icon" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg></a>
         </div>
-      </div>
+      </footer>
 
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer" role="contentinfo">
-      <p class="footer__copy"><span>&copy;</span> Trifold 2026</p>
-      <div class="footer__icons" role="list" aria-label="Social links">
-        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="footer__icon" aria-label="Twitter / X" role="listitem">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" stroke-width="2"/></svg>
-        </a>
-        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="footer__icon" aria-label="Instagram" role="listitem">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-        </a>
-        <a href="https://cal.com/" target="_blank" rel="noopener noreferrer" class="footer__icon" aria-label="Schedule a call" role="listitem">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg>
-        </a>
-        <a href="mailto:info@trifold.com" class="footer__icon" aria-label="Send an email" role="listitem">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="2,4 12,13 22,4"/></svg>
-        </a>
-      </div>
-    </footer>
-
+    </div>
   </div>
 
   <script src="../js/main.js"></script>
